@@ -1,5 +1,12 @@
 {
   "skills": {
+    "brand-identity": {
+      "commit": "c739c97957aee03556157b6f157655c39ca00dd2",
+      "computedHash": "aae1d0851d4e93da132fab945b818082befcb01779b0458b28f649fd4c17c3ce",
+      "skillPath": "skills/brand-identity/SKILL.md",
+      "source": "fatihaydost/brand-identity-skill",
+      "sourceType": "github"
+    },
     "design-taste-frontend": {
       "commit": "033b4aa63209158a6a8dd90c8a20bc2e782efbca",
       "computedHash": "885144af31d84c86a175239f5afed5a1873440fb5238efd2c8ea100b48f9d445",
