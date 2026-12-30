@@ -1,5 +1,54 @@
 {
   "skills": {
+    "awwwards-atlas": {
+      "commit": "9d949d4a8c2cc9e99a20ce36bde4354c44e740a9",
+      "computedHash": "20df79b4301fb9c1841d7c4cb863e38bc8af5aaf732bb2f627dba675d8042309",
+      "skillPath": "skills/awwwards-atlas/SKILL.md",
+      "source": "INSANE0777/awwwards-skills",
+      "sourceType": "github"
+    },
+    "awwwards-design-md": {
+      "commit": "9d949d4a8c2cc9e99a20ce36bde4354c44e740a9",
+      "computedHash": "e4babd862270ececb97063f4caac2e8bbc04d99c51a06521b91ff236c2316be9",
+      "skillPath": "skills/awwwards-design-md/SKILL.md",
+      "source": "INSANE0777/awwwards-skills",
+      "sourceType": "github"
+    },
+    "awwwards-doctor": {
+      "commit": "9d949d4a8c2cc9e99a20ce36bde4354c44e740a9",
+      "computedHash": "157c1b3175b492c8864df8a0c71c8e6e69cf3e3c1758e6e2b41365da375ff44e",
+      "skillPath": "skills/awwwards-doctor/SKILL.md",
+      "source": "INSANE0777/awwwards-skills",
+      "sourceType": "github"
+    },
+    "awwwards-inspiration": {
+      "commit": "9d949d4a8c2cc9e99a20ce36bde4354c44e740a9",
+      "computedHash": "27e27275e4104bd3814af5cf45225a90b69db0e60debde0fd51bba99f756a119",
+      "skillPath": "skills/awwwards-inspiration/SKILL.md",
+      "source": "INSANE0777/awwwards-skills",
+      "sourceType": "github"
+    },
+    "awwwards-motion-study": {
+      "commit": "9d949d4a8c2cc9e99a20ce36bde4354c44e740a9",
+      "computedHash": "a5c3f1c4e151c2cb71dd497ad67b34368dc3103179871786ef8513a284223a54",
+      "skillPath": "skills/awwwards-motion-study/SKILL.md",
+      "source": "INSANE0777/awwwards-skills",
+      "sourceType": "github"
+    },
+    "awwwards-section-loop": {
+      "commit": "9d949d4a8c2cc9e99a20ce36bde4354c44e740a9",
+      "computedHash": "34d2eed3a34e4484336ea069e04ac2e596f4c8b3aeaa60bf8aa16c334a2d25f3",
+      "skillPath": "skills/awwwards-section-loop/SKILL.md",
+      "source": "INSANE0777/awwwards-skills",
+      "sourceType": "github"
+    },
+    "awwwards-setup": {
+      "commit": "9d949d4a8c2cc9e99a20ce36bde4354c44e740a9",
+      "computedHash": "c6d6aa3779c40b04441b04c74b61c19eeb76585c6fc1ef9e64383aace060d517",
+      "skillPath": "skills/awwwards-setup/SKILL.md",
+      "source": "INSANE0777/awwwards-skills",
+      "sourceType": "github"
+    },
     "brand-identity": {
       "commit": "c739c97957aee03556157b6f157655c39ca00dd2",
       "computedHash": "aae1d0851d4e93da132fab945b818082befcb01779b0458b28f649fd4c17c3ce",
@@ -35,11 +84,25 @@
       "source": "pbakaus/impeccable",
       "sourceType": "github"
     },
+    "motion-authoring": {
+      "commit": "9d949d4a8c2cc9e99a20ce36bde4354c44e740a9",
+      "computedHash": "6bcbda783385554c44fea5bdd9186e80e875b0b248899a6fe35eaba6ee8168f6",
+      "skillPath": "skills/motion-authoring/SKILL.md",
+      "source": "INSANE0777/awwwards-skills",
+      "sourceType": "github"
+    },
     "oil-ui": {
       "commit": "5c8578209764900df93fba6762cd74ba88e23cab",
       "computedHash": "b3dd6b84609d67e7d030c2c1e63bf2af29edbf6bd7e781b3e80627bbb6effab0",
       "skillPath": "SKILL.md",
       "source": "oil-oil/oil-ui",
+      "sourceType": "github"
+    },
+    "recreate": {
+      "commit": "9d949d4a8c2cc9e99a20ce36bde4354c44e740a9",
+      "computedHash": "840ad1218b571151e5b5387018666fefd4e10fe40b408e7072e5fb34fd59d9e2",
+      "skillPath": "skills/recreate/SKILL.md",
+      "source": "INSANE0777/awwwards-skills",
       "sourceType": "github"
     },
     "stageshow": {
