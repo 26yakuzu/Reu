@@ -1,5 +1,12 @@
 {
   "skills": {
+    "design-taste-frontend": {
+      "commit": "033b4aa63209158a6a8dd90c8a20bc2e782efbca",
+      "computedHash": "885144af31d84c86a175239f5afed5a1873440fb5238efd2c8ea100b48f9d445",
+      "skillPath": "skills/taste-skill/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
+    },
     "dimensional-drawing": {
       "commit": "5c457437c8c83524308aad3b7443e81adcc13153",
       "computedHash": "eccba90e3927edba2b5ed98d26928b6560cb11ffe15ed1750dba89ecc7fa011a",
@@ -33,6 +40,13 @@
       "computedHash": "faaf72b41c206b98da5788093eb07fcdceb80dee90b5dc6dd921048196279474",
       "skillPath": "stageshow/SKILL.md",
       "source": "benjitaylor/skills",
+      "sourceType": "github"
+    },
+    "taste-copywriting": {
+      "commit": "033b4aa63209158a6a8dd90c8a20bc2e782efbca",
+      "computedHash": "a28154560b68fb4e0c659df38eee0569394133d0bb15ab16b6d527a295ed11b0",
+      "skillPath": "skills/taste-copywriting/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
       "sourceType": "github"
     }
   },
