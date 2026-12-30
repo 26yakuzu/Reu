@@ -1,5 +1,19 @@
 {
   "skills": {
+    "dimensional-drawing": {
+      "commit": "5c457437c8c83524308aad3b7443e81adcc13153",
+      "computedHash": "eccba90e3927edba2b5ed98d26928b6560cb11ffe15ed1750dba89ecc7fa011a",
+      "skillPath": "skills/dimensional-drawing/SKILL.md",
+      "source": "enesozturk/dimensional-drawing",
+      "sourceType": "github"
+    },
+    "dimensional-drawing-motion": {
+      "commit": "5c457437c8c83524308aad3b7443e81adcc13153",
+      "computedHash": "fb500ead2ef102fb078724e9a984f04a88b37153426a3c9564205567c9e3c24b",
+      "skillPath": "skills/dimensional-drawing-motion/SKILL.md",
+      "source": "enesozturk/dimensional-drawing",
+      "sourceType": "github"
+    },
     "impeccable": {
       "commit": "98b3a9d307d5e2477bac5fba66b557c8728bf3ad",
       "computedHash": "d62a3e1c2444b2a21e23bb47384fe38b615616cecafe6026aea2fb78f0b8ed1a",
